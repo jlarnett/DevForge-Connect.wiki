@@ -3,6 +3,13 @@
 None
 
 ## Meeting Summary
+**What have you done?**
+
+
+**What are you working on?**
+
+
+**What do you plan to do next?**
 
 
 ## Duration
