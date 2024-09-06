@@ -7,11 +7,13 @@ None
 
 Use ASP.Net for registration with email/password; social media registration is not included.
 
+
 **User Profiles:**
 
 User profiles are built into ASP.Net Core projects.
 
 Action Item: Ask Han whether a live database is required or if a local database is sufficient.
+
 
 **Admin Access:**
 
@@ -21,11 +23,13 @@ Action Item: Security and privacy measures will be assessed based on the databas
 
 AI Implementations:
 
+
 **Questions to Address:**
 
 How to match skills/difficulty to specific requirements.
 
 How to perform entity recognition (e.g., identifying the need for SQL skills when storing items).
+
 
 **Tasks:**
 
