@@ -40,3 +40,40 @@ None
 
 ## Duration
 1 Hour
+
+# **9/15/2024**
+## Absent
+None
+
+## Meeting Summary
+
+**Tasks Completed**
+* 
+
+**Current Tasks**
+* 
+
+**Next Steps**
+* 
+
+## Duration
+1 Hour
+
+# **9/22/2024**
+## Absent
+None
+
+## Meeting Summary
+
+**Tasks Completed**
+* 
+
+**Current Tasks**
+* 
+
+**Next Steps**
+* 
+
+## Duration
+1 Hour
+
